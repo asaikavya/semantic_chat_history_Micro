@@ -1,0 +1,10 @@
+.vs/
+bin/
+obj/
+.vscode/
+
+# --- IGNORE THESE FILES ---
+*.user
+*.suo
+appsettings.json
+secrets.json
